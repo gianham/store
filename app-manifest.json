@@ -302,7 +302,18 @@
       "icon": "https://play-lh.googleusercontent.com/NZ5UNeazssOfX6iP0JioUvnwKV_fb-DGOjgHVsnzXpC7XtORuGjnTXixXoUvEGhrR-gEU8aSuKkRVa9pTLgYjw=s0-br30",
       "apk": "https://dvtshophcm.com/appstore/Google79%20apk.apk",
       "downloadKey": "google-apk"
-    },   
+    },
+     {
+      "name": "Keyboard AndroidTV",
+      "version": "4.71",
+      "versionCode": 95,
+      "description": "Bàn phím android cho tvbox",
+      "category": "Ứng Dụng Khác",
+      "packageName": "com.google.Katniss",
+      "icon": "https://downloadr2.apkmirror.com/wp-content/uploads/2021/12/39/61c4a962165d3.png",
+      "apk": "KeyboardAndroidTV.apk",
+      "downloadKey": "keybor-apk"
+    },	
     {
       "name": "Projectivy Launcher",
       "version": "4.71",
