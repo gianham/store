@@ -10,7 +10,7 @@
       "name": "YouTubeTV ",
       "version": "1.0.0",
       "versionCode": 108,
-      "description": "YouTube cobalt cài cho AndroiTV xóa được youtube gốc, bản nhẹ cho các dòng RAM thấp",
+      "description": "YouTube mod KQC cài cho AndroiTV xóa được youtube gốc, dùng cho bản voice search",
       "category": "YouTube",
       "packageName": "com.google.android.youtube.tv",
       "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
@@ -19,13 +19,13 @@
     },
 	{
       "name": "YouTubeTV ",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "versionCode": 109,
-      "description": "YouTube cobalt cài cho AndroiTV xóa được youtube gốc",
+      "description": "YouTube Mod KQC cài cho AndroiTV xóa được youtube gốc, dùng cho bản Google Assistant",
       "category": "YouTube",
       "packageName": "com.google.android.youtube.tv",
       "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
-      "apk": "Youtube_cobalt_2.0.2.apk",
+      "apk": "Youtube_cobalt_2.0.3.apk",
       "downloadKey": "ytb1-apk"
     },
     {
@@ -296,11 +296,11 @@
       "name": "Google Assistant",
       "version": "4.71",
       "versionCode": 95,
-      "description": "Google assistant 7.21",
+      "description": "Google assistant",
       "category": "Ứng Dụng Khác",
       "packageName": "com.google.Katniss",
       "icon": "https://play-lh.googleusercontent.com/NZ5UNeazssOfX6iP0JioUvnwKV_fb-DGOjgHVsnzXpC7XtORuGjnTXixXoUvEGhrR-gEU8aSuKkRVa9pTLgYjw=s0-br30",
-      "apk": "https://dvtshophcm.com/appstore/Google79%20apk.apk",
+      "apk": "https://ximaotv.github.io/app/voice.apk",
       "downloadKey": "google-apk"
     },
      {
@@ -343,7 +343,7 @@
       "description": "Tạo macro tùy chỉnh trên remote, tạo các nút trên màn hình trong bất kỳ ứng dụng nào, và mở khóa chức năng mới từ các nút âm lượng của bạn!",
       "category": "Ứng Dụng Khác",
       "packageName": "com.spocky.projengmendu",
-      "icon": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/refs/heads/master/app/src/main/ic_launcher-web.png",
+      "icon": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/refs/heads/master/app/src/main/ic_launcher-web.pngf",
       "apk": "https://github.com/keymapperorg/KeyMapper/releases/download/v4.7.1/keymapper-4.7.1-foss.apk",
       "downloadKey": "KeyMapper-apk"
     },
