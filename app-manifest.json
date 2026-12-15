@@ -183,15 +183,15 @@
       "downloadKey": "rapnha-apk"
     },
     {
-      "name": "Chợ Phim",
+      "name": "Luxubu",
       "version": "1.1.0",
       "versionCode": 10100,
       "description": "Ứng dụng xem phim trên TV",
       "category": "Xem Phim",
-      "packageName": "com.chophim.tv",
-      "icon": "https://ximaotv.github.io/app/icons/app-chophim.png",
-      "apk": "https://ximaotv.github.io/app/chophim.apk",
-      "downloadKey": "chophim-apk"
+      "packageName": "com.luuxa.tv",
+      "icon": "https://ximaotv.github.io/app/icons/app-luxubu.png",
+      "apk": "https://ximaotv.github.io/app/luxubu.apk",
+      "downloadKey": "luxubu-apk"
     },
     {
       "name": "Film4k",
