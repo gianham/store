@@ -10,11 +10,23 @@
       "name": "YouTubeTV ",
       "version": "1.0.0",
       "versionCode": 108,
-      "description": "YouTube mod KQC cài cho AndroiTV xóa được youtube gốc, dùng cho bản voice search",
+      "description": "YouTube Mod KQC cài cho AndroiTV xóa được youtube gốc, dùng cho bản voice search",
       "category": "YouTube",
       "packageName": "com.google.android.youtube.tv",
       "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
       "apk": "https://raw.githubusercontent.com/gianham/store/refs/heads/main/app/cobalt.youtube.tv.1.0.0.apk",
+      "downloadKey": "ytb-apk"
+    },
+  "apps": [
+    {
+      "name": "YouTubeTV ",
+      "version": "1.0.8",
+      "versionCode": 108,
+      "description": "YouTube Mod KQC cài cho AndroiTV xóa được youtube gốc, dùng cho bản voice search",
+      "category": "YouTube",
+      "packageName": "com.google.android.youtube.tv",
+      "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
+      "apk": "https://raw.githubusercontent.com/gianham/store/refs/heads/main/app/cobalt.youtube.tv.1.0.8.apk",
       "downloadKey": "ytb-apk"
     },
 	{
