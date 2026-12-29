@@ -14,7 +14,7 @@
       "category": "YouTube",
       "packageName": "com.google.android.youtube.tv",
       "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
-      "apk": "https://raw.githubusercontent.com/gianham/store/7647eadb42d191a056b3f32e1a7d97385da8b193/app/cobalt.youtube.tv.1.0.0.apk",
+      "apk": "https://raw.githubusercontent.com/gianham/store/refs/heads/main/app/cobalt.youtube.tv.1.0.0.apk",
       "downloadKey": "ytb-apk"
     },
 	{
@@ -25,7 +25,7 @@
       "category": "YouTube",
       "packageName": "com.google.android.youtube.tv",
       "icon": "https://btn.io.vn/apk/img/app-googletv-ytb.png",
-      "apk": "Youtube_cobalt_2.0.2.apk",
+      "apk": "https://raw.githubusercontent.com/gianham/store/refs/heads/main/app/Youtube_cobalt_2.0.2.apk",
       "downloadKey": "ytb1-apk"
     },
     {
