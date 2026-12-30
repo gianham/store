@@ -17,7 +17,6 @@
       "apk": "https://raw.githubusercontent.com/gianham/store/refs/heads/main/app/cobalt.youtube.tv.1.0.0.apk",
       "downloadKey": "ytb-apk"
     },
-  "apps": [
     {
       "name": "YouTubeTV ",
       "version": "1.0.8",
